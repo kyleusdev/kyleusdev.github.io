@@ -3,3 +3,4 @@ Allow: /
 
 Host: https://kyleusdev.github.io
 Sitemap: https://kyleusdev.github.io/sona/sitemap.xml
+Sitemap: https://kyleusdev.github.io/rust-deck/sitemap.xml
